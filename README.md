@@ -73,7 +73,7 @@ Step 7: Finalize and Export
 - Impact of scaling in LLMs.
 - Limitations and ethical considerations.</p1>
 
-<h4Step 2: Introduction to Artificial Intelligence and Machine Learning></h4>
+<h4>Step 2: Introduction to Artificial Intelligence and Machine Learning></h4>
 <h4>Artificial Intelligence (AI):</h4>
 <p>Artificial Intelligence is a branch of computer science that enables machines to perform tasks that normally require human intelligence, such as learning, reasoning, problem-solving, and decision-making.</p>
 <h4>Machine Learning (ML):</h4>
