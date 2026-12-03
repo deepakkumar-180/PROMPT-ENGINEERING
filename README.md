@@ -109,4 +109,61 @@ They contain:
 - Decoder: Reconstructs or generates new data.
 Example: Generating new handwritten digit images.</p>
 <img width="1200" height="655" alt="image" src="https://github.com/user-attachments/assets/f702beb4-a21f-481f-91ab-7a944fee4926" />
+<h4>3. Diffusion Models</h4>
+<p>Diffusion models generate images by gradually removing noise from random data.
 
+Working process:
+1. Start with random noise.
+2. Learn how to remove noise.
+3. Gradually improve the image.
+4. Produce a final image.
+Example: AI image generation tools.</p>
+<img width="1200" height="605" alt="image" src="https://github.com/user-attachments/assets/52e5a33a-9cb0-4ed6-8947-0cc32fcbc52e" />
+<h4>Step 5: Introduction to Large Language Models (LLMs)</h4>
+<p>A Large Language Model (LLM) is an AI model trained on large amounts of text data to understand and generate human-like language.
+
+LLMs can perform different tasks, such as:
+- Answering questions.
+- Writing essays.
+- Translating languages.
+- Summarizing documents.
+- Generating programming code.
+- Explaining technical concepts.</p>
+<img width="536" height="327" alt="image" src="https://github.com/user-attachments/assets/23fe050e-c3f3-48f2-9e6b-7241891b9af4" />
+<h4>Step 6: Transformer Architecture</h4>
+<p>The Transformer is a deep learning architecture widely used in modern language models. It was introduced in the research paper Attention Is All You Need in 2017.
+
+It uses a mechanism called Self-Attention to understand relationships between words in a sentence.</p>
+<h4>Main Components:</h4>
+<p>Input Embedding – Converts words into numerical representations.
+Positional Encoding – Provides information about word positions.
+Self-Attention – Identifies relationships between words.
+Feed Forward Network – Processes the information.
+Output Layer – Produces the final predictions.</p>
+<img width="2738" height="1654" alt="image" src="https://github.com/user-attachments/assets/bd8b6e30-210b-47b2-8b80-5a53ceed0ddd" />
+<h4>Example:</h4>
+<p>Sentence: "The student reads a book."
+
+The Transformer processes the words and understands their relationships to generate meaningful language.</p>
+<h4>Step 7: Training Process and Data Requirements</h4>
+<p>Training is the process of teaching an AI model using large amounts of data.</p>
+<h4>Main Training Steps:</h4>
+<p>Data Collection – Collect text, images, audio, or other data.
+Data Cleaning – Remove incorrect and duplicate information.
+Tokenization – Convert text into smaller units called tokens.
+Pre-training – Train the model to learn general patterns.
+Fine-tuning – Improve the model for specific tasks.
+Evaluation – Test the model's performance.
+Deployment – Make the model available to users.</p>
+<h4>Example:</h4>
+<p>A language model trained using books, articles, and websites can learn grammar, vocabulary, and sentence structures.</p>
+<h4>Step 8: Applications of Generative AI</h4>
+<h5>1.CHATBOTS</h5><img width="1851" height="1619" alt="image" src="https://github.com/user-attachments/assets/13c8b0a2-5d54-40b6-953f-e8125bff2fea" />
+<p>Provides automatic answers to user questions and supports customer service.</p>
+<h5>2.IMAGE GENERATION</h5><img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/7570f862-1353-451f-918f-558029458a2e" />
+<P>Creates images, designs, and artwork from text prompts.</P>
+<h5>3.SOFTWARE DEVELOPMENT</h5><img width="1200" height="800" alt="image" src="https://github.com/user-attachments/assets/f598c3b5-929e-42e5-90e5-6aed68ba5955" />
+
+<P>Generates code, identifies errors, and explains programming concepts.</P>
+<H5>4.EDUCATION</H5><img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/01ce9e08-b3d6-4aac-94bf-214239f1faab" />
+<P>Helps students learn subjects, prepare notes, and understand difficult topics.</P>
